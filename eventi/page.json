@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "title": "Eventi dal lunedì 23 novembre a domenica 13 dicembre",
+  "title": "Eventi dal lunedì 30 novembre a domenica 20 dicembre",
   "slug": "eventi",
   "category": "eventi",
   "description": "Eventi in Friuli, in Veneto e nell’Austria vicina, ordinati per distanza da Tarcento e aggiornati automaticamente.",
   "createdAt": "2026-09-03",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-02",
   "pageCount": 1,
   "readingMinutes": 4,
   "coverImage": "assets/share-eventi-20260904-v2.jpg",
@@ -16,6 +16,6 @@
     "austria"
   ],
   "listed": true,
-  "eventsGeneratedAt": "2026-11-26T19:38:15+00:00",
-  "eventCount": 1350
+  "eventsGeneratedAt": "2026-12-02T00:31:12+00:00",
+  "eventCount": 1257
 }

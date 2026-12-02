@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "giufog/eventi",
-  "sourceSha": "f8fb288df7b4134e50c5fda456f850e6cba0a092",
-  "sourceRunId": 45880649120,
-  "sourceRunAttempt": 1,
-  "sourceRunNumber": 38,
-  "packageSha256": "3c4c0c777c1ca7651c3e961b1c881a0162cdbeb32dbe3ff9680d4e7f28dd3e41"
+  "sourceSha": "04826c11549465bef696a4e033c532237082f498",
+  "sourceRunId": 46772626394,
+  "sourceRunAttempt": 2,
+  "sourceRunNumber": 39,
+  "packageSha256": "a6daa2620c3751e448ae3e146ac59a4035c8bd7aa14325c697039362757a85bd"
 }
