@@ -1,8 +1,8 @@
 (async()=>{
 'use strict';
-const response=await fetch('assets/catalogo.json?v=20261215-static-dreams');
+const response=await fetch('assets/catalogo.json?v=20261215-pittorici');
 if(!response.ok)throw new Error('Catalogo non disponibile');
-const styles=(await response.json()).map(s=>({...s,beforeImage:s.beforeImage?'assets/'+s.beforeImage:'',beforeThumbnail:s.beforeThumbnail?'assets/'+s.beforeThumbnail:'',image:s.image?'assets/'+s.image+'?v=20261215-static-dreams':'',thumbnail:s.thumbnail?'assets/'+s.thumbnail+'?v=20261215-static-dreams':'',attributionFile:s.attributionFile?'assets/'+s.attributionFile:''}));
+const styles=(await response.json()).map(s=>({...s,beforeImage:s.beforeImage?'assets/'+s.beforeImage:'',beforeThumbnail:s.beforeThumbnail?'assets/'+s.beforeThumbnail:'',image:s.image?'assets/'+s.image+'?v=20261215-pittorici':'',thumbnail:s.thumbnail?'assets/'+s.thumbnail+'?v=20261215-pittorici':'',attributionFile:s.attributionFile?'assets/'+s.attributionFile:''}));
 const $=id=>document.getElementById(id);let category='Tutti',selected=null;
 const favorites=window.CatalogFavorites;favorites.init(styles,()=>render());
 const categories=['Tutti',...new Set(styles.map(s=>s.category))];
