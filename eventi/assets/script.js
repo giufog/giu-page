@@ -503,7 +503,8 @@ function configureFreshness(data) {
   }
   if (meta) {
     const checked = data?.generatedAt ? new Intl.DateTimeFormat('it-IT', { dateStyle: 'long', timeStyle: 'short' }).format(new Date(data.generatedAt)) : 'non indicato';
-    meta.textContent = `${data?.events?.length || 0} eventi · ultimo controllo ${checked}`;
+    const coverage = data?.friuliPartial ? ' · aggiornamento parziale per il Friuli' : '';
+    meta.textContent = `${data?.events?.length || 0} eventi · ultimo controllo ${checked}${coverage}`;
   }
 }
 
